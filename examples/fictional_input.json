@@ -1,0 +1,15 @@
+{
+  "notes": [
+    {
+      "id": "N1",
+      "title": "TLS validation",
+      "body": "Validate TLS certificates before connecting to an authorized personal lab."
+    },
+    {
+      "id": "N2",
+      "title": "Git review",
+      "body": "Review proposed code and pass tests before merging a branch."
+    }
+  ],
+  "question": "How to validate TLS certificates?"
+}
