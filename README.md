@@ -12,3 +12,9 @@ python -m unittest discover -s tests -v
 ```
 
 Fictional data only. This is a personal lab prototype, not a production integration. Extracted from the previously tested shared personal automation lab; see [source portfolio](https://github.com/sarvothamg/cloud-infrastructure-automation/tree/main/personal_ai_labs).
+
+## Optional semantic RAG runtime
+
+`semantic_rag.py` persists normalized real embedding vectors in SQLite and uses exact cosine retrieval, not a specialized approximate vector database. `live_smoke.py` uses MiniLM embeddings and FLAN-T5-small generation on CPU or CUDA, with fictional source notes, source IDs and a tested no-evidence path. The original lexical mode remains unchanged. Nine local unit tests pass (the new six use deterministic fixtures). Actual model execution is pending the `Real Semantic RAG Lab` workflow; fixture tests do not prove model inference. No hosted inference APIs or private data. Small-model generation is not a guarantee of factual accuracy.
+
+Run in an isolated personal Python environment with `torch`, `transformers>=4.48,<5`, `sentencepiece`, `safetensors`: `python live_smoke.py`. The CI uses CPU PyTorch. Model weights are downloaded from Hugging Face.
